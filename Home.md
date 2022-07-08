@@ -1,4 +1,4 @@
 Welcome to the protofmt wiki!
 
-# Architecture
+# Idea
 ![](https://github.com/pabloariasal/protofmt/blob/master/architecture.svg)
